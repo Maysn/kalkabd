@@ -26,5 +26,5 @@ const myModal = new bootstrap.Modal(document.getElementById("modal"), {
 win.addEventListener("click", function () {
   setTimeout(() => {
     myModal.show();
-  }, 3000);
+  }, 1500);
 });
